@@ -17,7 +17,7 @@ dependencies = [
     "six==1.17.0",
     "sqlparse==0.6.1",
     "tblib==3.2.2",
-    "urllib3==2.8.0"
+    "urllib3==2.8.1"
 ]
 
 [project.optional-dependencies]
@@ -27,7 +27,7 @@ test = [
     "mock==5.2.0",
     "pyflakes==4.1.0",
     "py-w3c==0.3.1",
-    "ruff==0.17.7",
+    "ruff==0.17.8",
     "selenium==4.55.0",
 ]
 postgres = [
@@ -35,5 +35,5 @@ postgres = [
 ]
 redis = [
     "django-redis==7.0.0",
-    "redis==8.2.0",
+    "redis==8.2.1",
 ]
